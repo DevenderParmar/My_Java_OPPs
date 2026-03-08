@@ -1,0 +1,168 @@
+Contstructor chaining
+
+calling one constructor from another constructor in the same class is called constructor chaining.
+--→ instead of writing the same initialization code again and again one constructor calls the other one.
+
+WHy? → reduce ducplicity, make program cleaner, use full in constructor overloading
+
+this keyword is also used in constructor chaining
+
+Static Keyword
+
+is a keyword that belongs to a class not to the object
+
+Static Block :
+
+→A static block in java is a special block of code that is used to initialize static variables of a class. it runs only once, when the class is loaded into the memory by JVM ecen befor the main() method executes. it is also called the static initialization block.
+
+class Demo{
+	static {
+}
+}
+Rule :- 1. no method name
+2. no return type
+3. no parameters
+
+why:- → to initialize the static variables
+→ to perform some operations when the class loads
+→to execute the code that should run only once, even if you create many objects, static block runs only once
+
+Static Block:
+
+Static block in java is a special block of code that is used to initialize static variable of a class.It runs only once ,when the class is loaded into the memory
+by JVM even before the main() method execution .It is also called the static Initialization block.
+
+Why Do We Need This:
+
+1. To Initializise the static varible.
+2. To perform some operations when the class loads.
+3. To execute the code that should run only once. even if you create many objects, static block run only one time.
+
+=> Important Points:
+
+1. Static block can access only static members not the non static variable because they need objects but static block runs  beofre object is created.
+
+=> Order of Execution is java  class:
+
+When a class Runs 
+
+ENCAPSULATION:
+Wrapping data(variable) and code(method) together into a single unit (class) and restricting direct accesss to the data.
+
+example:- banking example
+why do we need this:
+
+1. 
+
+SUPER keyword:
+
+It refers to the immediate parent class object
+it can be used inside the class
+
+----> To access parent class variation.
+----> call parent methods
+----> call parent class contructor
+
+why it is useful:
+
+---> you cannot access hidden parent variables
+---> you cannot call parent class consstructor explicitly.
+---> you cannot call overidden parent method.
+important point:
+---> you cannot use Super static method because method because static belongs to a class and super belongs to an object.
+
+---> super cannot access private members members (varible and methods)
+---> use only in inheritance if no extends no super will be use 
+---> must be the first line in constructor used for contructor chaining.
+---> refer to immediate parent only
+
+ABSTRACTION :
+
+It is a process of hiding iternal implementation details and showing only the essential functionality to the user
+
+
+Ways to achieve Abstraction is java
+
+---> 1. Abstarct class(Partial abstraction)
+---> 2. interface (100% abstraction) 
+
+
+
+What is an abstract class:
+
+1. A class declared using the keywrod abstract.
+
+--> cannot be instantiated (cannot create the object directly)
+
+----> can conatin:
+    --> normal method(concrete method) method with body
+    --> variable 
+    --> constructor
+
+Important Points about Absraction:
+
+
+1.If a class contain one abstract method the class must be the abstract class.
+2. Abstract class cab have:
+    --> static methods
+    --> constructors
+    --> final methods
+3. cannot create object directly
+4. child class must overite the abstract method
+5. If the child class does not implement abstract method ----> child must be abstract 
+
+
+Real Use cases of abstraction
+
+
+FINAL KEYWORD:-
+
+Final Variable:-
+When we declare a variable as final,its value cannot be changed once assigned.
+
+--> compile time error will come.
+---> A final variable musts be initialzed only once.
+---> it can be 
+    ---> Initialized at declaration.
+    ---> Initialized inside the construction (for instance variable)
+---> Helps to create final static variable (Constant)
+
+Final Method:-
+a final method is a method that cannot be overriden by a subclass.It means  that method implementation is complete and must not be changed by child classes.
+
+-->Yes we can inherit final method.
+----> You can ovreload the final method.
+
+Syntax:-
+
+
+
+
+
+
+Final Class:=
+
+A final class 
+
+
+INTERFACE:
+
+An interface is a blueprint of a class that contains
+
+1. abstract method  (by Default).
+2. public static final variables 
+3. static methods
+4. default methods (java 8).
+5. private methods (java 9).
+
+need :-
+1. achieving abstraction
+2. Achieving multiple inheritance
+
+Rules In Interface
+
+
+
+
+
+
