@@ -1,5 +1,3 @@
-
-
 abstract class Payment {
 	private int customerId;
 	private String paymentId;

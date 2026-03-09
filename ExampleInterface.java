@@ -6,6 +6,7 @@ public class ExampleInterface {
         d.display();
         a.display();
         a.show();
+        
     }
 }
 interface Demo{

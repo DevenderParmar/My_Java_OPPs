@@ -48,7 +48,4 @@ public class DemoAggregation {
         System.out.println(d.equals(p));
         
     }
-    void finalize(){
-        
-    }
 }
