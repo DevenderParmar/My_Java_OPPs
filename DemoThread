@@ -1,0 +1,26 @@
+public class DemoThread{
+    public void run()
+    {
+        System.out.println("This is my run method");
+        System.out.println("Thread Names......"+Thread.currentThread().getName());
+        System.out.println("Is Alive....."+Thread.currentThread().isAlive());
+        System.out.println("Daemon Threads......"+Thread.currentThread().isDaemon());
+        System.out.println("Priorities...."+Thread.currentThread().getPriority());
+        System.out.println("Ids...."+Thread.currentThread().getIds());
+    }
+     public static void main(String[] args)
+     {
+        DemoThread dt=new DemoThread();
+        DemoThread dt2=new DemoThread();
+        DemoThread dt3=new DemoThread();
+
+        dt.setName("India");
+        dt2.setName("Russia");
+        dt3.setName("Japan");
+        
+        dt.start():
+        dt2.start();
+        dt3.start();
+
+     }
+}

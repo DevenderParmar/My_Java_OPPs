@@ -161,7 +161,25 @@ need :-
 
 Rules In Interface
 
+Threads 
+It is the smallest 
 
+Ex:-
+
+While running a program
+-> it can prints data.
+-> read a file
+-> calculate the value at the same time.
+
+need of a Threads
+1. Multitasking
+2. cpu can work on differnt tasks at the same time 
+3. Fasater execution
+4. Improved performance
+
+Thread methods :
+ 
+ start() = This method start a new threadand internally calls the run() method.
 
 
 
