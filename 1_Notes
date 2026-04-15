@@ -180,7 +180,131 @@ need of a Threads
 Thread methods :
  
  start() = This method start a new threadand internally calls the run() method.
+ run()  = This method conatins the code that the thread will execute.
+ sleep() = pause the thread with specific 
+
+ Wrapper classe:
+
+ these are used to convert premitive data types into objects 
+
+ Need :-
+
+ Java is object oriented but premitive (int and char are not object) 
+ It helps when working with collection.
+
+ Primitive wrapper mapping:-
+
+ int -->  Integer 
+ char --> Character
+double --> Double
+floar --> Double 
+long --> Long
+short --> Short
+
+byte --> byte
+
+boolean --> boolean
+
+collection:-
+
+IT is a class which is used to store data ( group of objects) 
+It is an interface
+java.util.collection
+
+methods like add(), remove(), size()
+classes -> ArrayList, HashSet etc.
+
+Collections:-
+
+    It is a utility class 
+    java.util package 
+    methods sort(),reverse(),shuffle() --> maniplate data
+    Collections.sort();
+
+Iterable : it is the root interface for the iteration represent a collection of objects that can be tranversed one by one
+
+HashSet = Dulicate now allowed , one NULL values is  allowed
+
+List =  It represent the ordered collection where:
+    1. elements are stored insertino order.
+    2. you can access elemlnets using a idex.
+    3. duplicate elements are allowed.
+
+Important Classes.
+
+1. ArrayList
+
+    --> uses dynamic array 
+    --> Fast for retrieval
+-    -> slower for access no (no direct indexing internally)
+
+2. LinkedLIst
+    --> uses doubly linked list 
+    --> fast for insertion/deletion
+    --> slower for access(no direction indexing internally)
+
+3.vector = Oldest classes used to store dynamic array.
+
+    --> THread safe
+    --> slower than ArrayList
+    -->it stores element in an ordered manner
+    -->ALlow duplicate values
+    -->allow null value 
+    --> automatically resize when the elemeent added.
+
+COMPARABLE:
+
+    Comparable is an interface used to define the natural sorting order of objects
+
+    Aviablable in java.lang.Comparable
+
+NEED:
+
+    In java, sorting works easily for:
+    int, float ,string (already have natural order)
+    But for custom objects (like student, employee), java doesn't know how to sort
+    So we use comparable to define that logic
 
 
+METHODS in Comparable
+ int compareTo(T o)
+
+ How compareTo works
+ It returns:
+
+ Return value meaning
+0   Both are equal
+Positive (>0) Current object is greater 
+Negative (<0) Current object is smaller   
+
+COMPARATOR
+    When you want multiple sorting logics
+
+    1. By name
+    2.By id
+    etc, then we use the comparator interface
+
+Method use for comparator :- int compare(obj1,obj2)
+
+Default interface  = Interface can defined methods with default implementation useful for adding new methods to interfaces 
+                     without breaking the existing implementation.
+
+--> provide a body inside the interface , can be overidden by implementing class or classes.
+ex = like a menu card in an restraunt
 
 
+Important KEYWORDS :-
+
+1.STATIC 
+2.ABSTRACT
+3.FINAL
+4.This
+5.SUPER
+
+STAIIC = IT DO NOT REQUIRE OBJECTSS , STATIC BELONG TO ITS CLASS 
+
+1.static methods in interface which are defined in the interface with the keyword static 
+2.static method contain the complete definition of the functional
+3. static method cant be overridden in the implementation class because it helongs to interface itself
+4. It belongs to interface not to the object 
+5. you can call the static method using (interface_name.method_name())
